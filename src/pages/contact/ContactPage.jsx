@@ -1,9 +1,11 @@
 import ContactForm from "./ContactForm";
+import { Link } from "react-router-dom";
 
 export default function ContactPage() {
   return (
     <>
       <h1>Contact</h1>
+      <Link to="/"><button className="btn btn-login">Return to Home</button></Link>
 
       <div className="bg-dark row-item">
         <p>
