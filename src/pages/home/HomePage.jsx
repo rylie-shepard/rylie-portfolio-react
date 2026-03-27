@@ -1,3 +1,5 @@
+import { Link } from "react-router-dom";
+
 export default function HomePage() {
   return (
     <>
@@ -15,11 +17,17 @@ export default function HomePage() {
             </li>
             <li className="header-menu-item"><a href="/blog">Shepard&apos;s Blog Page</a></li>
             <li className="header-menu-item"><a href="/contact">Contact</a></li>
+            <li className="header-menu-item"><Link to="/login">Login/Register</Link></li>
           </ul>
         </nav>
       </header>
 
       <div className="bg-light">
+        <section className="login-cta">
+          <h2>Have you been here before?</h2>
+          <p><Link to="/login" className="btn btn-login">Go to Login / Register</Link></p>
+        </section>
+
         <section className="highlighted">
           <p className="introduction">
             Hello, my name is <strong>Rylie Shepard</strong> front-end web developer and UX designer{" "}

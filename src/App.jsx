@@ -5,6 +5,7 @@ import BlogPage from "./pages/blog/BlogPage";
 import ContactPage from "./pages/contact/ContactPage";
 import TodosPage from "./pages/todos/TodosPage";
 import ProjectsPage from "./pages/projects/ProjectsPage";
+import LoginPage from "./pages/login/LoginPage";
 
 export default function App() {
   return (
@@ -14,7 +15,8 @@ export default function App() {
         <Route path="/contact" element={<ContactPage />} />
         <Route path="/todos" element={<TodosPage />} />
         <Route path="/blog" element={<BlogPage />} />
-	<Route path="/projects" element={<ProjectsPage />} />
+	      <Route path="/projects" element={<ProjectsPage />} />
+        <Route path="/login" element={<LoginPage />} />
       </Routes>
     </BrowserRouter>
   );
